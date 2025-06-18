@@ -11,9 +11,9 @@
 
 __sieve__ is a Python package for non-parametric regression using the method of sieves in multivariate tensor product spaces. It implements both least-squares and L1-penalized sieve estimators through orthogonal basis expansions, offering computational efficiency and strong statistical properties for general reproducing kernel Hilbert spaces.
 
-<br><br>
+<br>
 
-> **⚠️ Note:**
+> [!WARNING]
 > This package is currently in active development.
 
 ## Citation
